@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz App</title>
+    <style>
+        body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f0f0f0;
+}
+
+#quiz-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.option {
+  padding: 10px;
+  margin: 5px 0;
+  background: #e0e0e0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: #c0c0c0;
+}
+
+.option.selected {
+  background: #90ee90;
+}
+    </style>
+</head>
+
+<body>
+    <div id="quiz-container"></div>
+    <div id="timer"></div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
